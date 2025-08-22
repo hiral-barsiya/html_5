@@ -1,0 +1,65 @@
+Question 1: Explain the structure of an HTML table and the purpose of each of the following elements: <table>, <tr>, <th>, <td>, and <thead>.
+
+Answer:
+
+HTML TABLE STRUCTURE:
+
+HTML tables are used to display data in rows and columns, like a spreadsheet. They have a specific structure with different elements for different parts.
+
+TABLE ELEMENTS AND THEIR PURPOSE:
+
+1. <table> Element:
+   - Purpose: Container for the entire table
+   - Wraps all other table elements
+   - Defines where the table starts and ends
+   - Example: <table>...all table content...</table>
+
+2. <tr> Element (Table Row):
+   - Purpose: Creates a horizontal row in the table
+   - Contains table cells (th or td elements)
+   - Each <tr> represents one row of data
+   - Example: <tr>...cells go here...</tr>
+
+3. <th> Element (Table Header):
+   - Purpose: Creates header cells
+   - Used for column or row titles
+   - Usually displayed in bold and centered
+   - Helps screen readers understand table structure
+   - Example: <th>Name</th><th>Age</th>
+
+4. <td> Element (Table Data):
+   - Purpose: Creates regular data cells
+   - Contains the actual table content/data
+   - Each <td> represents one piece of information
+   - Example: <td>John</td><td>25</td>
+
+5. <thead> Element (Table Head):
+   - Purpose: Groups header content together
+   - Contains the header rows of the table
+   - Helps separate headers from body content
+   - Improves accessibility and styling
+   - Example: <thead><tr><th>Header 1</th></tr></thead>
+
+BASIC TABLE STRUCTURE:
+
+<table>
+  <thead>
+    <tr>
+      <th>Header 1</th>
+      <th>Header 2</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Data 1</td>
+      <td>Data 2</td>
+    </tr>
+  </tbody>
+</table>
+
+BENEFITS OF PROPER STRUCTURE:
+- Better accessibility for screen readers
+- Easier to style with CSS
+- Clear separation of headers and data
+- Improved semantic meaning
+- Better browser support

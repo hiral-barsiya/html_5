@@ -1,0 +1,53 @@
+Question 3: What is the purpose of the label element in a form, and how does it improve accessibility?
+
+Answer:
+
+PURPOSE OF LABEL ELEMENT:
+
+The label element connects descriptive text to form inputs. It tells users what information to enter in each form field.
+
+Basic function:
+- Describes what each input field is for
+- Creates a connection between text and input
+- Makes forms easier to understand
+
+HOW LABELS IMPROVE ACCESSIBILITY:
+
+1. Screen Reader Support:
+   - Screen readers announce the label text when users focus on an input
+   - Helps blind users understand what information to enter
+   - Provides context for each form field
+
+2. Click Area Expansion:
+   - Users can click on the label text to focus the input
+   - Makes small checkboxes and radio buttons easier to select
+   - Improves usability for people with motor difficulties
+
+3. Clear Instructions:
+   - Provides clear, descriptive text for each field
+   - Reduces confusion about what information is needed
+   - Helps users with cognitive disabilities
+
+4. Form Navigation:
+   - Assistive technologies can jump between labels
+   - Makes form completion faster and easier
+   - Improves overall user experience
+
+HOW TO USE LABELS:
+
+Method 1 - Using 'for' attribute:
+<label for="username">Username:</label>
+<input type="text" id="username">
+
+Method 2 - Wrapping the input:
+<label>
+  Email:
+  <input type="email">
+</label>
+
+BENEFITS:
+- Better accessibility
+- Improved user experience
+- Easier form completion
+- Professional appearance
+- Required for web standards compliance

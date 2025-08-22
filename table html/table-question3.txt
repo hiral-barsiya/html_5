@@ -1,0 +1,81 @@
+Question 3: Why should tables be used sparingly for layout purposes? What is a better alternative?
+
+Answer:
+
+WHY AVOID TABLES FOR LAYOUT:
+
+Tables were commonly used for webpage layout in the past, but this is now considered bad practice.
+
+PROBLEMS WITH TABLE LAYOUTS:
+
+1. Accessibility Issues:
+   - Screen readers expect tables to contain data, not layout
+   - Confuses users with disabilities
+   - Makes navigation difficult for assistive technologies
+   - Violates web accessibility standards
+
+2. SEO Problems:
+   - Search engines expect tables to contain structured data
+   - Table markup adds unnecessary code
+   - Makes content harder for search engines to understand
+   - Can negatively impact search rankings
+
+3. Mobile Responsiveness:
+   - Tables don't adapt well to small screens
+   - Difficult to make responsive designs
+   - Content may become unreadable on mobile devices
+   - Fixed table structure doesn't flow naturally
+
+4. Maintenance Difficulties:
+   - Complex nested table structures are hard to update
+   - Making design changes requires restructuring entire tables
+   - Code becomes messy and difficult to read
+   - Harder for other developers to understand
+
+5. Performance Issues:
+   - Tables load slower because browsers must calculate entire table before displaying
+   - More HTML code means larger file sizes
+   - Inefficient use of bandwidth
+
+6. Semantic Problems:
+   - Tables have semantic meaning (they represent data)
+   - Using them for layout misuses their intended purpose
+   - Makes code less meaningful and harder to understand
+
+BETTER ALTERNATIVES:
+
+1. CSS Flexbox:
+   - Purpose: One-dimensional layouts (rows or columns)
+   - Benefits: Flexible, responsive, easy alignment
+   - Best for: Navigation bars, card layouts, centering content
+
+2. CSS Grid:
+   - Purpose: Two-dimensional layouts (rows and columns)
+   - Benefits: Powerful grid system, precise control
+   - Best for: Complex page layouts, magazine-style designs
+
+3. CSS Float (older method):
+   - Purpose: Basic positioning and wrapping
+   - Benefits: Simple to understand
+   - Best for: Simple layouts, text wrapping around images
+
+4. CSS Positioning:
+   - Purpose: Precise element placement
+   - Benefits: Exact control over element position
+   - Best for: Overlays, fixed headers, absolute positioning
+
+WHEN TO USE TABLES:
+
+Tables should ONLY be used for:
+- Displaying tabular data (spreadsheet-like information)
+- Comparing data across rows and columns
+- Financial reports, statistics, schedules
+- Any data that naturally fits in rows and columns
+
+MODERN APPROACH:
+- Use HTML for structure and meaning
+- Use CSS for layout and styling
+- Choose layout method based on content needs
+- Always consider mobile-first responsive design
+
+The key principle: Use the right tool for the right job. Tables are for data, CSS is for layout.

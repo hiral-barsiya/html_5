@@ -1,0 +1,61 @@
+Question 2: Explain the basic structure of an HTML document. Identify the mandatory tags and their purposes.
+
+Answer:
+
+Basic Structure of an HTML Document:
+
+An HTML document follows a specific hierarchical structure that browsers can interpret and display. Here's the basic structure:
+
+```
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document Title</title>
+</head>
+<body>
+    <!-- Content goes here -->
+</body>
+</html>
+```
+
+Mandatory Tags and Their Purposes:
+
+1. <!DOCTYPE html>
+   - Purpose: Declares the document type and HTML version
+   - Must be the first line in an HTML document
+   - Tells the browser to render the page in standards mode
+   - Ensures consistent rendering across different browsers
+
+2. <html>
+   - Purpose: Root element that wraps all content on the page
+   - Contains all other HTML elements
+   - Often includes lang attribute to specify the document's language
+   - Provides the foundation for the entire document structure
+
+3. <head>
+   - Purpose: Contains metadata about the document
+   - Information in <head> is not displayed on the webpage
+   - Includes title, meta tags, links to stylesheets, scripts, etc.
+   - Provides instructions to browsers and search engines
+
+4. <title>
+   - Purpose: Defines the title of the document
+   - Displayed in the browser's title bar or tab
+   - Used by search engines as the clickable headline
+   - Important for SEO and bookmarking
+
+5. <body>
+   - Purpose: Contains the visible content of the webpage
+   - Everything users see and interact with goes inside <body>
+   - Includes text, images, links, forms, and other elements
+   - Only one <body> element is allowed per document
+
+Additional Important Elements (though not strictly mandatory):
+
+- <meta charset="UTF-8">: Specifies character encoding
+- <meta name="viewport">: Controls layout on mobile browsers
+- These meta tags are essential for modern web development
+
+The hierarchical structure ensures proper nesting and semantic organization of content.

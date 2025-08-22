@@ -1,0 +1,82 @@
+Question 3: What is the difference between block-level elements and inline elements in HTML? Provide examples of each.
+
+Answer:
+
+Block-Level Elements vs Inline Elements:
+
+BLOCK-LEVEL ELEMENTS:
+
+Characteristics:
+- Take up the full width available (100% of parent container)
+- Always start on a new line
+- Create a "block" of content
+- Can contain other block-level and inline elements
+- Have top and bottom margins by default
+- Can have width and height properties applied
+
+Display Behavior:
+- Stack vertically on top of each other
+- Force line breaks before and after the element
+- Respect padding, margin, width, and height properties
+
+Examples of Block-Level Elements:
+- <div> - Generic container for grouping content
+- <p> - Paragraph of text
+- <h1> to <h6> - Headings
+- <ul>, <ol>, <li> - Lists and list items
+- <header> - Page or section header
+- <footer> - Page or section footer
+- <main> - Main content area
+- <section> - Thematic grouping of content
+- <article> - Self-contained content
+- <aside> - Sidebar content
+- <nav> - Navigation links
+- <blockquote> - Block quotations
+- <pre> - Preformatted text
+- <form> - Form container
+- <table> - Table container
+
+INLINE ELEMENTS:
+
+Characteristics:
+- Only take up as much width as necessary
+- Do not start on a new line
+- Flow with the text content
+- Cannot contain block-level elements (with few exceptions)
+- Do not respect top/bottom margins
+- Width and height properties are ignored
+
+Display Behavior:
+- Sit side by side on the same line
+- Wrap to the next line when they reach the container's edge
+- Only respect left/right margins and padding
+
+Examples of Inline Elements:
+- <span> - Generic inline container
+- <a> - Hyperlinks
+- <strong> - Important text (bold)
+- <em> - Emphasized text (italic)
+- <b> - Bold text
+- <i> - Italic text
+- <u> - Underlined text
+- <small> - Smaller text
+- <mark> - Highlighted text
+- <code> - Inline code
+- <kbd> - Keyboard input
+- <var> - Variables
+- <sub> - Subscript
+- <sup> - Superscript
+- <img> - Images
+- <input> - Form inputs
+- <button> - Buttons
+- <label> - Form labels
+
+Key Differences Summary:
+
+1. Layout: Block elements stack vertically, inline elements flow horizontally
+2. Width: Block elements take full width, inline elements take only necessary width
+3. Line breaks: Block elements force line breaks, inline elements don't
+4. Nesting: Block elements can contain both block and inline, inline elements typically contain only inline
+5. Styling: Block elements respect all CSS box model properties, inline elements have limitations
+
+Note: CSS can change the display behavior of elements using the 'display' property (block, inline, inline-block, etc.).

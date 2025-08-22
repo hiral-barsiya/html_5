@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Product Catalog</title>
+</head>
+<body>
+
+  <h2 style="text-align:center;">Product Catalog</h2>
+
+  <table style="width: 90%; margin: auto; border: 1px solid #000; border-collapse: collapse; font-family: Arial, sans-serif;">
+
+    <!-- Table Header -->
+    <thead>
+      <tr style="background-color: #f2f2f2;">
+        <th style="border: 1px solid #000; padding: 8px;">Product Name</th>
+        <th style="border: 1px solid #000; padding: 8px;">Product Image</th>
+        <th style="border: 1px solid #000; padding: 8px;">Price</th>
+        <th style="border: 1px solid #000; padding: 8px;">Description</th>
+        <th style="border: 1px solid #000; padding: 8px;">Availability</th>
+      </tr>
+    </thead>
+
+    <!-- Table Body -->
+    <tbody>
+      <!-- Product 1 -->
+      <tr>
+        <td style="border: 1px solid #000; padding: 8px;">Wireless Mouse</td>
+        <td style="border: 1px solid #000; padding: 8px;">
+          <img src="https://www.takeaseat.sg/wp-content/uploads/2021/03/Logitech-MX-Ergo-Vertical-Wireless-Ergonomic-Mouse-3.jpg" alt="Mouse" width="100">
+        </td>
+        <td style="border: 1px solid #000; padding: 8px;">2500</td>
+        <td style="border: 1px solid #000; padding: 8px;">Ergonomic wireless mouse with USB receiver.</td>
+        <td style="border: 1px solid #000; padding: 8px;">In Stock</td>
+      </tr>
+
+      <!-- Product 2 with rowspan (same description for two versions) -->
+      <tr>
+        <td style="border: 1px solid #000; padding: 8px;">Bluetooth Headphones</td>
+        <td style="border: 1px solid #000; padding: 8px;">
+          <img src="https://th.bing.com/th/id/R.b99d98dadb2c162f00b605ccefd7d679?rik=EY4bCOslWrPdQQ&riu=http%3a%2f%2fwww.bhphotovideo.com%2fimages%2fimages2500x2500%2fsony_mdrzx330bt_b_on_ear_bluetooth_headphones_1126537.jpg&ehk=zy70MPqGr6CS8vWBbfx9KBQOv77%2fmBU0iMtyRpDg2yU%3d&risl=&pid=ImgRaw&r=0" alt="Headphones" width="100">
+        </td>
+        <td style="border: 1px solid #000; padding: 8px;">4500</td>
+        <td rowspan="2" style="border: 1px solid #000; padding: 8px;">Wireless headphones with noise cancellation.</td>
+        <td style="border: 1px solid #000; padding: 8px;">In Stock</td>
+      </tr>
+
+      <!-- Product 2 variant -->
+      <tr>
+        <td style="border: 1px solid #000; padding: 8px;">Bluetooth Headphones (Red)</td>
+        <td style="border: 1px solid #000; padding: 8px;">
+          <img src="https://th.bing.com/th/id/OPAC.1Nc1BRVnQ6r7YA474C474?w=592&h=550&o=5&pid=21.1" alt="Red Headphones" width="100">
+        </td>
+        <td style="border: 1px solid #000; padding: 8px;">4700</td>
+        <td style="border: 1px solid #000; padding: 8px;">Out of Stock</td>
+      </tr>
+
+      <!-- Product 3 with colspan -->
+      <tr>
+        <td colspan="2" style="border: 1px solid #000; padding: 8px;">USB-C Charger</td>
+        <td style="border: 1px solid #000; padding: 8px;">1599</td>
+        <td style="border: 1px solid #000; padding: 8px;">Fast charging USB-C wall charger.</td>
+        <td style="border: 1px solid #000; padding: 8px;">In Stock</td>
+      </tr>
+    </tbody>
+
+  </table>
+
+</body>
+</html>

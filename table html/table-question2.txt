@@ -1,0 +1,90 @@
+Question 2: What is the difference between colspan and rowspan in tables? Provide examples.
+
+Answer:
+
+COLSPAN vs ROWSPAN:
+
+These are attributes used to make table cells span across multiple columns or rows.
+
+COLSPAN ATTRIBUTE:
+
+Purpose:
+- Makes a cell stretch across multiple columns horizontally
+- Combines several columns into one cell
+- Used when data applies to multiple columns
+
+How it works:
+- colspan="2" means the cell takes up 2 columns
+- colspan="3" means the cell takes up 3 columns
+
+Example:
+<table>
+  <tr>
+    <th colspan="2">Student Information</th>
+  </tr>
+  <tr>
+    <td>Name</td>
+    <td>Age</td>
+  </tr>
+  <tr>
+    <td>John</td>
+    <td>20</td>
+  </tr>
+</table>
+
+Result: "Student Information" header spans across both Name and Age columns.
+
+ROWSPAN ATTRIBUTE:
+
+Purpose:
+- Makes a cell stretch across multiple rows vertically
+- Combines several rows into one cell
+- Used when data applies to multiple rows
+
+How it works:
+- rowspan="2" means the cell takes up 2 rows
+- rowspan="3" means the cell takes up 3 rows
+
+Example:
+<table>
+  <tr>
+    <td rowspan="2">Math</td>
+    <td>Algebra</td>
+  </tr>
+  <tr>
+    <td>Geometry</td>
+  </tr>
+</table>
+
+Result: "Math" cell spans down across both Algebra and Geometry rows.
+
+COMBINING BOTH:
+
+You can use colspan and rowspan together:
+
+<table>
+  <tr>
+    <td colspan="2" rowspan="2">Main Topic</td>
+    <td>Detail 1</td>
+  </tr>
+  <tr>
+    <td>Detail 2</td>
+  </tr>
+</table>
+
+KEY DIFFERENCES:
+
+Colspan:
+- Horizontal spanning (left to right)
+- Affects column width
+- Reduces number of cells needed in that row
+
+Rowspan:
+- Vertical spanning (top to bottom)
+- Affects row height
+- Reduces number of cells needed in following rows
+
+IMPORTANT NOTES:
+- When using colspan/rowspan, reduce the number of cells in affected rows/columns
+- Always count carefully to avoid broken table structure
+- These attributes help create more complex table layouts

@@ -1,0 +1,50 @@
+Question 2: Explain the difference between the GET and POST methods in form submission. When should each be used?
+
+Answer:
+
+GET METHOD:
+
+How it works:
+- Sends form data in the URL
+- Data appears after the "?" in the web address
+- Example: website.com/search?name=john&age=25
+
+Characteristics:
+- Data is visible in the URL
+- Limited data size (about 2000 characters)
+- Can be bookmarked
+- Cached by browsers
+- Less secure
+
+When to use GET:
+- Search forms
+- Filtering data
+- When data is not sensitive
+- When you want bookmarkable results
+- Retrieving information
+
+POST METHOD:
+
+How it works:
+- Sends form data in the request body
+- Data is hidden from the URL
+- No size limit for data
+
+Characteristics:
+- Data is not visible in URL
+- Can send large amounts of data
+- Cannot be bookmarked
+- Not cached by browsers
+- More secure
+
+When to use POST:
+- Login forms
+- Registration forms
+- Uploading files
+- Sending sensitive information
+- Creating or updating data
+- When data changes something on the server
+
+SIMPLE RULE:
+- Use GET when you're asking for information
+- Use POST when you're sending private information or making changes

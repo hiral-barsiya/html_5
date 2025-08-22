@@ -1,0 +1,39 @@
+Question 1: What are HTML forms used for? Describe the purpose of the input, textarea, select, and button elements.
+
+Answer:
+
+HTML FORMS PURPOSE:
+HTML forms are used to collect information from users on websites. They allow users to enter data and send it to a server for processing.
+
+Common uses:
+- Contact forms
+- Login pages
+- Registration forms
+- Search boxes
+- Surveys and feedback
+- Online shopping checkout
+
+FORM ELEMENTS:
+
+1. INPUT Element:
+   - Purpose: Collects single-line user input
+   - Types: text, email, password, number, date, checkbox, radio
+   - Examples: name fields, email addresses, passwords
+
+2. TEXTAREA Element:
+   - Purpose: Collects multi-line text input
+   - Used for: comments, messages, descriptions
+   - Allows users to write longer text
+
+3. SELECT Element:
+   - Purpose: Creates dropdown menus
+   - Provides list of options to choose from
+   - Saves space and gives predefined choices
+   - Examples: country selection, age ranges
+
+4. BUTTON Element:
+   - Purpose: Triggers actions in forms
+   - Types: submit (sends form), reset (clears form), button (custom action)
+   - Makes forms interactive and functional
+
+These elements work together to create user-friendly forms that collect and process information effectively.

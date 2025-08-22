@@ -1,0 +1,39 @@
+Question 1: Define HTML. What is the purpose of HTML in web development?
+
+Answer:
+
+HTML (HyperText Markup Language) is the standard markup language used to create and structure web pages. It uses a system of tags and elements to define the content and structure of a webpage.
+
+Definition:
+HTML stands for HyperText Markup Language where:
+- HyperText refers to the ability to link between different documents or sections
+- Markup refers to the way content is marked up with tags to define its structure and meaning
+- Language indicates it follows specific syntax rules and conventions
+
+Purpose of HTML in Web Development:
+
+1. Structure and Content Organization:
+   - Provides the skeletal framework for web pages
+   - Defines headings, paragraphs, lists, tables, and other content elements
+   - Creates a logical hierarchy of information
+
+2. Semantic Meaning:
+   - Gives meaning to content through semantic elements
+   - Helps browsers, search engines, and assistive technologies understand content context
+   - Improves accessibility for users with disabilities
+
+3. Foundation for Web Technologies:
+   - Serves as the base layer that works with CSS (styling) and JavaScript (interactivity)
+   - Provides the document structure that other technologies can manipulate
+
+4. Cross-Platform Compatibility:
+   - Works across different browsers, devices, and operating systems
+   - Ensures consistent content delivery regardless of the viewing platform
+
+5. SEO and Discoverability:
+   - Helps search engines understand and index web content
+   - Improves website visibility in search results
+
+6. Linking and Navigation:
+   - Enables hyperlinks to connect different pages and resources
+   - Creates navigation structures for user interaction
